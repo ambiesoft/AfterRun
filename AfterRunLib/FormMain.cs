@@ -1,14 +1,17 @@
+using CommandLine.Utility;
+using Microsoft.WindowsAPICodePack.Taskbar;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
-using CommandLine.Utility;
 using System.Diagnostics;
-using Microsoft.WindowsAPICodePack.Taskbar;
+using System.Drawing;
+using System.IO;
 using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Windows.Forms;
+using Microsoft.WindowsAPICodePack.ApplicationServices;
 
 namespace Ambiesoft.AfterRunLib
 {
@@ -179,7 +182,10 @@ namespace Ambiesoft.AfterRunLib
         {
             if (!userInput_.IsShutdown && userInput_.ExeArgs.Count == 0)
             {
-                MessageBox.Show(Properties.Resources.NoArguments);
+                MessageBox.Show(Properties.Resources.NoArguments,
+                    Application.ProductName,
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                 Close();
                 return;
             }
@@ -222,7 +228,7 @@ namespace Ambiesoft.AfterRunLib
             }
             else if (userInput_.PidsToWait != null)
             {
-                this.Text = string.Format(Properties.Resources.WaitingForProcessID + " " +"| {1}",
+                this.Text = string.Format(Properties.Resources.WaitingForProcessID + " " + "| {1}",
                     string.Join(", ", userInput_.PidsToWait.Select(x => x.ToString()).ToArray()),
                     Application.ProductName);
                 timerMain.Interval = 5000;
@@ -233,7 +239,22 @@ namespace Ambiesoft.AfterRunLib
                 Debug.Assert(true);
                 Close();
             }
+
             timerMain.Enabled = true;
+            int keepSeconds = ((int)timerMain.Tag + 60);
+
+            // keeps windows awake while counting down
+            new Thread(() =>
+            {
+                Thread.CurrentThread.IsBackground = true;
+
+                PowerManager.SetThreadExecutionState(
+                    ExecutionStates.Continuous | ExecutionStates.SystemRequired);
+
+                Thread.Sleep(keepSeconds * 1000);
+
+                PowerManager.SetThreadExecutionState(ExecutionStates.Continuous);
+            }).Start();
         }
 
         private bool EnableLaunch

@@ -1,3 +1,6 @@
+2025/11/10 v3.0.3
+Keeps the windows os awake while counting down
+
 2025/10/27 v3.0.2
 Rebuild after amblib upgrade
 

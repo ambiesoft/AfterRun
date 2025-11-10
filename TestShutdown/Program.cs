@@ -18,9 +18,9 @@ namespace TestShutdown
             Application.SetCompatibleTextRenderingDefault(false);
             Ambiesoft.AfterRunLib.FormMain form = new Ambiesoft.AfterRunLib.FormMain(
                 new Ambiesoft.AfterRunLib.UserInput(
-                    false,
+                    true,
                     null,
-                    null,
+                    500,
                     null,
                     System.Diagnostics.ProcessWindowStyle.Normal,
                     false));
