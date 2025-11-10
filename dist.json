@@ -13,7 +13,7 @@
     "archivedir": "C:/Linkout/",
     "remotedir": "https://ambiesoft.com/ffdav/uploads/AfterRun/",
     "remotesha1" : "https://ambiesoft.com/ffdav/uploads/getSha1.php?file=AfterRun/{}",
-    
+    "remoteonedrivedir":"https://1drv.ms/f/c/f0d9ddc561f5cf32/EusqDS6CV9tOupVZgGv3ESwBQs5ag5iiBrI6Tp0onYQTzA?e=LDWWWc",
     "TotalFileCount": "exact",
     
     "ShouldNotBeFiles": [
