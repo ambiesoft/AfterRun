@@ -25,6 +25,31 @@ namespace Ambiesoft.AfterRunLib
 
         readonly string okText_;
         readonly string cancelText_;
+
+        // Event to notify listeners when a launch/start action is about to occur.
+        // Subscribers receive LaunchEventArgs containing whether the launch was explicitly requested
+        // and a reference to the current UserInput.
+        public event EventHandler<LaunchEventArgs> OnLaunch;
+
+        // Event args for the OnLaunch event
+        public class LaunchEventArgs : EventArgs
+        {
+            public bool Requested { get; }
+            public UserInput UserInput { get; }
+
+            public LaunchEventArgs(bool requested, UserInput ui)
+            {
+                Requested = requested;
+                UserInput = ui;
+            }
+        }
+
+        // Helper to raise the OnLaunch event
+        protected virtual void RaiseOnLaunch(bool requested)
+        {
+            OnLaunch?.Invoke(this, new LaunchEventArgs(requested, userInput_));
+        }
+
         public FormMain(UserInput ui)
         {
             userInput_ = ui;
@@ -69,8 +94,13 @@ namespace Ambiesoft.AfterRunLib
 
             // this.WindowState = FormWindowState.Normal;
 
+            // Notify subscribers that a launch attempt is about to occur (or been requested).
+            // Raise the event only when a launch/shutdown branch will be evaluated.
             if (bDoLaunch || !userInput_.DefaultCancel)
             {
+                // Raise the event with the originally requested flag (bDoLaunch).
+                RaiseOnLaunch(bDoLaunch);
+
                 if (!userInput_.IsShutdown)
                 {
                     foreach (var exearg in userInput_.ExeArgs)
