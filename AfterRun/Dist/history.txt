@@ -1,3 +1,6 @@
+2025/11/17 v3.0.4
+Added OnLaunch event
+
 2025/11/10 v3.0.3
 Keeps the windows os awake while counting down
 
