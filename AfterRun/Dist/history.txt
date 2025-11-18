@@ -1,3 +1,6 @@
+2025/11/19 v3.0.5
+Topmost when shutdown
+
 2025/11/17 v3.0.4
 Added OnLaunch event
 

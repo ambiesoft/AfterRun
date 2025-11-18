@@ -230,7 +230,8 @@ namespace Ambiesoft.AfterRunLib
 
             if (userInput_.IsShutdown)
             {
-                lvExes.Enabled = false;
+                lvExes.Visible = false;
+                this.TopMost = true;
             }
             else
             {
