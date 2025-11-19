@@ -278,13 +278,16 @@ namespace Ambiesoft.AfterRunLib
             new Thread(() =>
             {
                 Thread.CurrentThread.IsBackground = true;
+                for (int i = 0; i < keepSeconds; i++)
+                {
+                    PowerManager.SetThreadExecutionState(
+                        ExecutionStates.Continuous |
+                        ExecutionStates.SystemRequired);
 
-                PowerManager.SetThreadExecutionState(
-                    ExecutionStates.Continuous | ExecutionStates.SystemRequired);
-
-                Thread.Sleep(keepSeconds * 1000);
-
+                    Thread.Sleep(1000);
+                }
                 PowerManager.SetThreadExecutionState(ExecutionStates.Continuous);
+
             }).Start();
         }
 

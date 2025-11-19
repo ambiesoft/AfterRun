@@ -1,3 +1,6 @@
+2025/11/19 v3.0.6
+Fixed to prevent sleep during shutdown countdown by using a different method to prevent sleep
+
 2025/11/19 v3.0.5
 Topmost when shutdown
 
