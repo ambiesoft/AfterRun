@@ -61,6 +61,24 @@ namespace Ambiesoft.AfterRunLib.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to After Directory Empty.
+        /// </summary>
+        internal static string ConditionAfterDirectoryEmpty {
+            get {
+                return ResourceManager.GetString("ConditionAfterDirectoryEmpty", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Time Elapsed.
+        /// </summary>
+        internal static string ConditionAfterTimeElapsed {
+            get {
+                return ResourceManager.GetString("ConditionAfterTimeElapsed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to The input dialog cannot be displayed when waiting with the process..
         /// </summary>
         internal static string DialogNotDisplayedWhenPidWait {

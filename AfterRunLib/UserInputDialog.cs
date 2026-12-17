@@ -16,6 +16,10 @@ namespace Ambiesoft.AfterRunLib
     public partial class UserInputDialog : Form
     {
         readonly string SECTION_DEFAULT_VALUES = "DefaultValues";
+
+        readonly string SECTION_OPTION = "Option";
+        readonly string KEY_COMBO_CONDITION = "ComboCondition";
+
         readonly string KEY_EXECUTABLE = "Executable";
         readonly string KEY_ARGUMENT = "Argument";
         readonly string KEY_INTERVAL = "Interval";
@@ -36,9 +40,24 @@ namespace Ambiesoft.AfterRunLib
 
         private void UserInputDialog_Load(object sender, EventArgs e)
         {
+
             // Setup comboboxes, these lines must not place at Ctor because
             HashIni ini = Profile.ReadAll(Program.IniPath);
             string s;
+            int i;
+
+            // Setup condition combobox
+            comboCondition.Items.Clear();
+            comboCondition.Items.Add(item: Properties.Resources.ConditionAfterTimeElapsed);
+            comboCondition.Items.Add(item: Properties.Resources.ConditionAfterDirectoryEmpty);
+            if (Profile.GetInt(SECTION_OPTION, KEY_COMBO_CONDITION, 0, out i, ini))
+            {
+                comboCondition.SelectedIndex = i;
+            }
+            else
+            {
+                comboCondition.SelectedIndex = 0;
+            }
 
             // cmbExe.Text is not set properly
             {
@@ -85,6 +104,17 @@ namespace Ambiesoft.AfterRunLib
             }
         }
         private void btnStart_Click(object sender, EventArgs e)
+        { 
+            if(comboCondition.SelectedIndex == 0)
+            {
+                start_TimeElapsed(sender, e);
+            }
+            else if(comboCondition.SelectedIndex == 1)
+            {
+                
+            }
+        }
+        private void start_TimeElapsed(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(cmbInterval.Text) || cmbInterval.Text == "0")
             {
@@ -152,7 +182,8 @@ namespace Ambiesoft.AfterRunLib
         private void btnSetAsDefault_Click(object sender, EventArgs e)
         {
             HashIni ini = Profile.ReadAll(Program.IniPath);
-
+            
+            Profile.WriteInt(SECTION_OPTION, KEY_COMBO_CONDITION, comboCondition.SelectedIndex, ini);
             Profile.WriteString(SECTION_DEFAULT_VALUES, KEY_EXECUTABLE, cmbExe.Text, ini);
             Profile.WriteString(SECTION_DEFAULT_VALUES, KEY_ARGUMENT, cmbArg.Text, ini);
             Profile.WriteString(SECTION_DEFAULT_VALUES, KEY_INTERVAL, cmbInterval.Text, ini);

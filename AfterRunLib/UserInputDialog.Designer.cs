@@ -41,6 +41,11 @@
             this.label1 = new System.Windows.Forms.Label();
             this.lblDurationInformation = new System.Windows.Forms.Label();
             this.chkStartWithMinimized = new System.Windows.Forms.CheckBox();
+            this.groupCondition = new System.Windows.Forms.GroupBox();
+            this.groupAfterConditon = new System.Windows.Forms.GroupBox();
+            this.comboCondition = new System.Windows.Forms.ComboBox();
+            this.groupCondition.SuspendLayout();
+            this.groupAfterConditon.SuspendLayout();
             this.SuspendLayout();
             // 
             // btnStart
@@ -117,21 +122,43 @@
             this.chkStartWithMinimized.Name = "chkStartWithMinimized";
             this.chkStartWithMinimized.UseVisualStyleBackColor = true;
             // 
+            // groupCondition
+            // 
+            resources.ApplyResources(this.groupCondition, "groupCondition");
+            this.groupCondition.Controls.Add(this.comboCondition);
+            this.groupCondition.Controls.Add(this.cmbInterval);
+            this.groupCondition.Controls.Add(this.lblDuration);
+            this.groupCondition.Name = "groupCondition";
+            this.groupCondition.TabStop = false;
+            // 
+            // groupAfterConditon
+            // 
+            resources.ApplyResources(this.groupAfterConditon, "groupAfterConditon");
+            this.groupAfterConditon.Controls.Add(this.cmbExe);
+            this.groupAfterConditon.Controls.Add(this.btnBrowseExe);
+            this.groupAfterConditon.Controls.Add(this.cmbArg);
+            this.groupAfterConditon.Controls.Add(this.label1);
+            this.groupAfterConditon.Controls.Add(this.lblExecutable);
+            this.groupAfterConditon.Name = "groupAfterConditon";
+            this.groupAfterConditon.TabStop = false;
+            // 
+            // comboCondition
+            // 
+            resources.ApplyResources(this.comboCondition, "comboCondition");
+            this.comboCondition.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboCondition.FormattingEnabled = true;
+            this.comboCondition.Name = "comboCondition";
+            // 
             // UserInputDialog
             // 
             this.AcceptButton = this.btnStart;
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.CancelButton = this.btnCancel;
+            this.Controls.Add(this.groupAfterConditon);
             this.Controls.Add(this.chkStartWithMinimized);
+            this.Controls.Add(this.groupCondition);
             this.Controls.Add(this.lblDurationInformation);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.lblExecutable);
-            this.Controls.Add(this.lblDuration);
-            this.Controls.Add(this.cmbInterval);
-            this.Controls.Add(this.cmbArg);
-            this.Controls.Add(this.cmbExe);
-            this.Controls.Add(this.btnBrowseExe);
             this.Controls.Add(this.btnSetAsDefault);
             this.Controls.Add(this.btnCancel);
             this.Controls.Add(this.btnStart);
@@ -140,6 +167,10 @@
             this.Name = "UserInputDialog";
             this.ShowIcon = false;
             this.Load += new System.EventHandler(this.UserInputDialog_Load);
+            this.groupCondition.ResumeLayout(false);
+            this.groupCondition.PerformLayout();
+            this.groupAfterConditon.ResumeLayout(false);
+            this.groupAfterConditon.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -159,5 +190,8 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblDurationInformation;
         private System.Windows.Forms.CheckBox chkStartWithMinimized;
+        private System.Windows.Forms.GroupBox groupCondition;
+        private System.Windows.Forms.GroupBox groupAfterConditon;
+        private System.Windows.Forms.ComboBox comboCondition;
     }
 }

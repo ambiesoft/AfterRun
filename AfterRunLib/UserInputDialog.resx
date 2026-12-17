@@ -123,7 +123,7 @@
   </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="btnStart.Location" type="System.Drawing.Point, System.Drawing">
-    <value>308, 211</value>
+    <value>349, 422</value>
   </data>
   <data name="btnStart.Size" type="System.Drawing.Size, System.Drawing">
     <value>95, 28</value>
@@ -145,13 +145,13 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnStart.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>6</value>
   </data>
   <data name="btnCancel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
   </data>
   <data name="btnCancel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>409, 211</value>
+    <value>450, 422</value>
   </data>
   <data name="btnCancel.Size" type="System.Drawing.Size, System.Drawing">
     <value>95, 28</value>
@@ -172,13 +172,13 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnCancel.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>5</value>
   </data>
   <data name="btnSetAsDefault.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Left</value>
   </data>
   <data name="btnSetAsDefault.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 211</value>
+    <value>12, 422</value>
   </data>
   <data name="btnSetAsDefault.Size" type="System.Drawing.Size, System.Drawing">
     <value>154, 28</value>
@@ -199,13 +199,13 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnSetAsDefault.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>4</value>
   </data>
   <data name="btnBrowseExe.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
   <data name="btnBrowseExe.Location" type="System.Drawing.Point, System.Drawing">
-    <value>447, 83</value>
+    <value>473, 37</value>
   </data>
   <data name="btnBrowseExe.Size" type="System.Drawing.Size, System.Drawing">
     <value>57, 20</value>
@@ -223,19 +223,19 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;btnBrowseExe.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupAfterConditon</value>
   </data>
   <data name="&gt;&gt;btnBrowseExe.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>1</value>
   </data>
   <data name="cmbExe.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
   <data name="cmbExe.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 83</value>
+    <value>6, 37</value>
   </data>
   <data name="cmbExe.Size" type="System.Drawing.Size, System.Drawing">
-    <value>429, 23</value>
+    <value>461, 23</value>
   </data>
   <data name="cmbExe.TabIndex" type="System.Int32, mscorlib">
     <value>200</value>
@@ -247,19 +247,19 @@
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cmbExe.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupAfterConditon</value>
   </data>
   <data name="&gt;&gt;cmbExe.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>0</value>
   </data>
   <data name="cmbArg.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
   <data name="cmbArg.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 127</value>
+    <value>6, 81</value>
   </data>
   <data name="cmbArg.Size" type="System.Drawing.Size, System.Drawing">
-    <value>429, 23</value>
+    <value>461, 23</value>
   </data>
   <data name="cmbArg.TabIndex" type="System.Int32, mscorlib">
     <value>300</value>
@@ -271,13 +271,13 @@
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cmbArg.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupAfterConditon</value>
   </data>
   <data name="&gt;&gt;cmbArg.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>2</value>
   </data>
   <data name="cmbInterval.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 29</value>
+    <value>6, 89</value>
   </data>
   <data name="cmbInterval.Size" type="System.Drawing.Size, System.Drawing">
     <value>121, 23</value>
@@ -292,16 +292,16 @@
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cmbInterval.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupCondition</value>
   </data>
   <data name="&gt;&gt;cmbInterval.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>1</value>
   </data>
   <data name="lblDuration.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="lblDuration.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 11</value>
+    <value>6, 71</value>
   </data>
   <data name="lblDuration.Size" type="System.Drawing.Size, System.Drawing">
     <value>62, 15</value>
@@ -319,16 +319,16 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblDuration.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupCondition</value>
   </data>
   <data name="&gt;&gt;lblDuration.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>2</value>
   </data>
   <data name="lblExecutable.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="lblExecutable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 65</value>
+    <value>6, 19</value>
   </data>
   <data name="lblExecutable.Size" type="System.Drawing.Size, System.Drawing">
     <value>75, 15</value>
@@ -346,16 +346,16 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblExecutable.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupAfterConditon</value>
   </data>
   <data name="&gt;&gt;lblExecutable.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 109</value>
+    <value>6, 63</value>
   </data>
   <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
     <value>70, 15</value>
@@ -373,16 +373,16 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label1.Parent" xml:space="preserve">
-    <value>$this</value>
+    <value>groupAfterConditon</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="lblDurationInformation.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="lblDurationInformation.Location" type="System.Drawing.Point, System.Drawing">
-    <value>139, 32</value>
+    <value>139, 55</value>
   </data>
   <data name="lblDurationInformation.Size" type="System.Drawing.Size, System.Drawing">
     <value>0, 15</value>
@@ -400,13 +400,16 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;lblDurationInformation.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
+  </data>
+  <data name="chkStartWithMinimized.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
   </data>
   <data name="chkStartWithMinimized.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="chkStartWithMinimized.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 167</value>
+    <value>12, 397</value>
   </data>
   <data name="chkStartWithMinimized.Size" type="System.Drawing.Size, System.Drawing">
     <value>147, 19</value>
@@ -427,6 +430,84 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;chkStartWithMinimized.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="groupCondition.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="comboCondition.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="comboCondition.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 34</value>
+  </data>
+  <data name="comboCondition.Size" type="System.Drawing.Size, System.Drawing">
+    <value>521, 23</value>
+  </data>
+  <data name="comboCondition.TabIndex" type="System.Int32, mscorlib">
+    <value>603</value>
+  </data>
+  <data name="&gt;&gt;comboCondition.Name" xml:space="preserve">
+    <value>comboCondition</value>
+  </data>
+  <data name="&gt;&gt;comboCondition.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;comboCondition.Parent" xml:space="preserve">
+    <value>groupCondition</value>
+  </data>
+  <data name="&gt;&gt;comboCondition.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="groupCondition.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="groupCondition.Size" type="System.Drawing.Size, System.Drawing">
+    <value>533, 229</value>
+  </data>
+  <data name="groupCondition.TabIndex" type="System.Int32, mscorlib">
+    <value>601</value>
+  </data>
+  <data name="groupCondition.Text" xml:space="preserve">
+    <value>&amp;Condition</value>
+  </data>
+  <data name="&gt;&gt;groupCondition.Name" xml:space="preserve">
+    <value>groupCondition</value>
+  </data>
+  <data name="&gt;&gt;groupCondition.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupCondition.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupCondition.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="groupAfterConditon.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left, Right</value>
+  </data>
+  <data name="groupAfterConditon.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 251</value>
+  </data>
+  <data name="groupAfterConditon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>533, 129</value>
+  </data>
+  <data name="groupAfterConditon.TabIndex" type="System.Int32, mscorlib">
+    <value>602</value>
+  </data>
+  <data name="groupAfterConditon.Text" xml:space="preserve">
+    <value>&amp;After condition met</value>
+  </data>
+  <data name="&gt;&gt;groupAfterConditon.Name" xml:space="preserve">
+    <value>groupAfterConditon</value>
+  </data>
+  <data name="&gt;&gt;groupAfterConditon.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupAfterConditon.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupAfterConditon.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -436,7 +517,7 @@
     <value>96, 96</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>516, 251</value>
+    <value>557, 462</value>
   </data>
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Meiryo UI, 9pt</value>
